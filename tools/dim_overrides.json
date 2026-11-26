@@ -20,5 +20,11 @@
   "B": 17.0,
   "H": 10.7,
   "src": "RSI store page, closed (stowed) length 46 x 17 m; game data 71 m is the extended cargo spine. Chosen by the user."
+ },
+ "Skylark": {
+  "L": 7.0,
+  "B": 6.5,
+  "H": 3.0,
+  "src": "official Skylark dimension graphic (7 x 6.5 x 3 m), supplied by the user; store page says 6.5 x 4"
  }
 }

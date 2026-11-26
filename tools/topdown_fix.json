@@ -97,5 +97,10 @@
   "rot": 270,
   "credit": "scorg.tools ship 306 top view",
   "alpha": true
+ },
+ "Skylark": {
+  "file": "local:tools/img_src/skylark-top.png",
+  "rot": 0,
+  "credit": "official Skylark top view, supplied by the user"
  }
 }

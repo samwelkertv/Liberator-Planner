@@ -304,3 +304,4 @@ A simple web app for planning which Star Citizen ships and vehicles go where on 
   - **scorg.tools top views** for Nova, G12, PTV, RAFT, STV, Scythe, Meteor, MDC, Khartu-al, Glaive, Blade, and Reliant (Kore, Mako/Sen/Tana). Sources live in `tools/img_src/scorg/<id>.webp`; `"alpha": true` in `topdown_fix.json` crops them without a cutout.
   - **Still no top view anywhere** (wiki or scorg): Command Module, Hyun, Basher, S-65 Stingray, Skylark, UTV.
   - **Share code:** Loadouts panel → Copy code / Load code. The code is `LP1.` + base64url(gzip(JSON of snapState)), with `LP0.` for uncompressed. Loading saves it as a new "Imported <date>" loadout.
+- **v28.1:** Skylark top view (official image supplied by the user, cut out from its grey background) and official size 7 × 6.5 × 3 m as an override (the store page says 6.5 × 4).

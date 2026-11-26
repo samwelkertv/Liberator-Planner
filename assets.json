@@ -880,8 +880,8 @@
   "img": "img/meteor.webp",
   "page": "https://starcitizen.tools/Meteor",
   "cf": 1,
-  "top": "img/top/meteor.webp",
-  "topsrc": "scorg.tools ship 301 top view"
+  "topsrc": "scorg.tools ship 301 top view",
+  "top": "img/top/meteor.webp"
  },
  "Mantis": {
   "variants": [
@@ -935,7 +935,10 @@
   "H": 3.5,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/skylark.webp",
-  "page": "https://starcitizen.tools/Skylark"
+  "page": "https://starcitizen.tools/Skylark",
+  "cf": 1,
+  "top": "img/top/skylark.webp",
+  "topsrc": "official Skylark top view, supplied by the user"
  },
  "Zeus / Variants": {
   "variants": [
@@ -1178,8 +1181,8 @@
   "img": "img/mdc-pdc.webp",
   "page": "https://starcitizen.tools/MDC",
   "cf": 1,
-  "top": "img/top/mdc-pdc.webp",
-  "topsrc": "scorg.tools ship 306 top view"
+  "topsrc": "scorg.tools ship 306 top view",
+  "top": "img/top/mdc-pdc.webp"
  },
  "MTC": {
   "variants": [
@@ -1206,8 +1209,8 @@
   "img": "img/ptv-golf-cart.webp",
   "page": "https://starcitizen.tools/PTV",
   "cf": 1,
-  "top": "img/top/ptv-golf-cart.webp",
-  "topsrc": "scorg.tools ship 215 top view"
+  "topsrc": "scorg.tools ship 215 top view",
+  "top": "img/top/ptv-golf-cart.webp"
  },
  "ROC": {
   "variants": [
@@ -1248,8 +1251,8 @@
   "img": "img/stv-buggy.webp",
   "page": "https://starcitizen.tools/STV",
   "cf": 1,
-  "top": "img/top/stv-buggy.webp",
-  "topsrc": "scorg.tools ship 240 top view"
+  "topsrc": "scorg.tools ship 240 top view",
+  "top": "img/top/stv-buggy.webp"
  },
  "UTV (big buggy)": {
   "variants": [
@@ -1286,8 +1289,8 @@
   "img": "img/g12-a.webp",
   "page": "https://starcitizen.tools/G12",
   "cf": 1,
-  "top": "img/top/g12-a.webp",
-  "topsrc": "scorg.tools ship 208 top view"
+  "topsrc": "scorg.tools ship 208 top view",
+  "top": "img/top/g12-a.webp"
  },
  "X1 / Variants": {
   "variants": [
@@ -1378,8 +1381,8 @@
   "img": "img/nova.webp",
   "page": "https://starcitizen.tools/Nova",
   "cf": 1,
-  "top": "img/top/nova.webp",
-  "topsrc": "scorg.tools ship 154 top view"
+  "topsrc": "scorg.tools ship 154 top view",
+  "top": "img/top/nova.webp"
  },
  "Storm": {
   "variants": [
@@ -1546,8 +1549,8 @@
   "img": "img/raft.webp",
   "page": "https://starcitizen.tools/RAFT",
   "cf": 1,
-  "top": "img/top/raft.webp",
-  "topsrc": "scorg.tools ship 226 top view"
+  "topsrc": "scorg.tools ship 226 top view",
+  "top": "img/top/raft.webp"
  },
  "Valkyrie": {
   "variants": [
