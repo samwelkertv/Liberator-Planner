@@ -22,5 +22,13 @@
  "F7C-M Super Hornet Mk II": {
   "img": "img/top/f7cm-super-mk2-scorg.webp",
   "src": "https://scorg.tools/ship-information/293/Anvil+F7C-M+Super+Hornet+Mk+II"
+ },
+ "MISC Reliant Kore": {
+  "img": "img/top/reliant-kore-scorg.webp",
+  "src": "https://scorg.tools/ship-information/90/MISC+Reliant+Kore"
+ },
+ "MISC Reliant Mako": {
+  "img": "img/top/reliant-mako-scorg.webp",
+  "src": "https://scorg.tools/ship-information/105/MISC+Reliant+Mako"
  }
 }

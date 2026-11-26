@@ -13,8 +13,8 @@
   "img": "img/avenger-all.webp",
   "page": "https://starcitizen.tools/Avenger_Titan",
   "cf": 1,
-  "top": "img/top/avenger-all.webp",
-  "topsrc": "https://starcitizen.tools/File%3AAvenger_Titan_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AAvenger_Titan_in_space_-_Above.jpg",
+  "top": "img/top/avenger-all.webp"
  },
  "Eclipse": {
   "variants": [
@@ -27,8 +27,8 @@
   "img": "img/eclipse.webp",
   "page": "https://starcitizen.tools/Eclipse",
   "cf": 1,
-  "top": "img/top/eclipse.webp",
-  "topsrc": "https://starcitizen.tools/File%3AEclipse_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AEclipse_in_space_-_Above.jpg",
+  "top": "img/top/eclipse.webp"
  },
  "Gladius": {
   "variants": [
@@ -43,8 +43,8 @@
   "img": "img/gladius.webp",
   "page": "https://starcitizen.tools/Gladius",
   "cf": 1,
-  "top": "img/top/gladius.webp",
-  "topsrc": "https://starcitizen.tools/File%3AGladius_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AGladius_in_space_-_Above.jpg",
+  "top": "img/top/gladius.webp"
  },
  "Redeemer": {
   "variants": [
@@ -57,8 +57,8 @@
   "img": "img/redeemer.webp",
   "page": "https://starcitizen.tools/Redeemer",
   "cf": 1,
-  "top": "img/top/redeemer.webp",
-  "topsrc": "https://starcitizen.tools/File%3ARedeemer_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ARedeemer_in_space_-_Above.jpg",
+  "top": "img/top/redeemer.webp"
  },
  "Sabre / Variants": {
   "variants": [
@@ -75,8 +75,8 @@
   "img": "img/sabre-variants.webp",
   "page": "https://starcitizen.tools/Sabre",
   "cf": 1,
-  "top": "img/top/sabre-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3ASabre_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ASabre_in_space_-_Above.jpg",
+  "top": "img/top/sabre-variants.webp"
  },
  "Vanguard / Variants": {
   "variants": [
@@ -92,8 +92,8 @@
   "img": "img/vanguard-variants.webp",
   "page": "https://starcitizen.tools/Vanguard_Warden",
   "cf": 1,
-  "top": "img/top/vanguard-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3AVanguard_Warden_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AVanguard_Warden_in_space_-_Above.jpg",
+  "top": "img/top/vanguard-variants.webp"
  },
  "Arrow": {
   "variants": [
@@ -106,8 +106,8 @@
   "img": "img/arrow.webp",
   "page": "https://starcitizen.tools/Arrow",
   "cf": 1,
-  "top": "img/top/arrow.webp",
-  "topsrc": "https://starcitizen.tools/File%3AArrow_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AArrow_in_space_-_Above.jpg",
+  "top": "img/top/arrow.webp"
  },
  "C8 PIsces": {
   "variants": [
@@ -122,8 +122,8 @@
   "img": "img/c8-pisces.webp",
   "page": "https://starcitizen.tools/C8_Pisces",
   "cf": 1,
-  "top": "img/top/c8-pisces.webp",
-  "topsrc": "https://starcitizen.tools/File%3AC8_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AC8_in_space_-_Above.jpg",
+  "top": "img/top/c8-pisces.webp"
  },
  "F7A/C-Variants": {
   "variants": [
@@ -142,8 +142,8 @@
   "img": "img/f7a-c-variants.webp",
   "page": "https://starcitizen.tools/F7C_Hornet_Mk_II",
   "cf": 1,
-  "top": "img/top/f7a-c-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3AF7C_Hornet_Mk_II_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AF7C_Hornet_Mk_II_in_space_-_Above.jpg",
+  "top": "img/top/f7a-c-variants.webp"
  },
  "F8A / F8C": {
   "variants": [
@@ -157,8 +157,8 @@
   "img": "img/f8a-f8c.webp",
   "page": "https://starcitizen.tools/F8C_Lightning",
   "cf": 1,
-  "top": "img/top/f8a-f8c.webp",
-  "topsrc": "https://starcitizen.tools/File%3AF8C_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AF8C_in_space_-_Above.jpg",
+  "top": "img/top/f8a-f8c.webp"
  },
  "Gladiator": {
   "variants": [
@@ -171,8 +171,8 @@
   "img": "img/gladiator.webp",
   "page": "https://starcitizen.tools/Gladiator",
   "cf": 1,
-  "top": "img/top/gladiator.webp",
-  "topsrc": "https://starcitizen.tools/File%3AGladiator_in_Space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AGladiator_in_Space_-_Above.jpg",
+  "top": "img/top/gladiator.webp"
  },
  "Hawk": {
   "variants": [
@@ -185,8 +185,8 @@
   "img": "img/hawk.webp",
   "page": "https://starcitizen.tools/Hawk",
   "cf": 1,
-  "top": "img/top/hawk.webp",
-  "topsrc": "https://starcitizen.tools/File%3AHawk_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AHawk_in_space_-_Above.jpg",
+  "top": "img/top/hawk.webp"
  },
  "Hurricane": {
   "variants": [
@@ -199,8 +199,8 @@
   "img": "img/hurricane.webp",
   "page": "https://starcitizen.tools/Hurricane",
   "cf": 1,
-  "top": "img/top/hurricane.webp",
-  "topsrc": "https://starcitizen.tools/File%3AHurricane_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AHurricane_in_space_-_Above.jpg",
+  "top": "img/top/hurricane.webp"
  },
  "Terrapin/Medic": {
   "variants": [
@@ -214,8 +214,8 @@
   "img": "img/terrapin-medic.webp",
   "page": "https://starcitizen.tools/Terrapin",
   "cf": 1,
-  "top": "img/top/terrapin-medic.webp",
-  "topsrc": "https://starcitizen.tools/File%3ATerrapin_in_space_-_Above_2.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ATerrapin_in_space_-_Above_2.jpg",
+  "top": "img/top/terrapin-medic.webp"
  },
  "MPUV / Variants": {
   "variants": [
@@ -230,8 +230,8 @@
   "img": "img/mpuv-variants.webp",
   "page": "https://starcitizen.tools/MPUV_Personnel",
   "cf": 1,
-  "top": "img/top/mpuv-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3AMPUV_1P_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AMPUV_1P_in_space_-_Above.jpg",
+  "top": "img/top/mpuv-variants.webp"
  },
  "SRV": {
   "variants": [
@@ -244,8 +244,8 @@
   "img": "img/srv.webp",
   "page": "https://starcitizen.tools/SRV",
   "cf": 1,
-  "top": "img/top/srv.webp",
-  "topsrc": "https://starcitizen.tools/File%3ASRV_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ASRV_in_space_-_Above.jpg",
+  "top": "img/top/srv.webp"
  },
  "Mustang / Variants": {
   "variants": [
@@ -262,8 +262,8 @@
   "img": "img/mustang-variants.webp",
   "page": "https://starcitizen.tools/Mustang_Alpha",
   "cf": 1,
-  "top": "img/top/mustang-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3AMustang_Alpha_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AMustang_Alpha_in_space_-_Above.jpg",
+  "top": "img/top/mustang-variants.webp"
  },
  "Nomad": {
   "variants": [
@@ -276,8 +276,8 @@
   "img": "img/nomad.webp",
   "page": "https://starcitizen.tools/Nomad",
   "cf": 1,
-  "top": "img/top/nomad.webp",
-  "topsrc": "https://starcitizen.tools/File%3ANomad_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ANomad_in_space_-_Above.jpg",
+  "top": "img/top/nomad.webp"
  },
  "Ares": {
   "variants": [
@@ -291,8 +291,8 @@
   "img": "img/ares.webp",
   "page": "https://starcitizen.tools/Ares_Star_Fighter_Ion",
   "cf": 1,
-  "top": "img/top/ares.webp",
-  "topsrc": "https://starcitizen.tools/File%3AAres_Ion_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AAres_Ion_in_space_-_Above.jpg",
+  "top": "img/top/ares.webp"
  },
  "Intrepid": {
   "variants": [
@@ -305,8 +305,8 @@
   "img": "img/intrepid.webp",
   "page": "https://starcitizen.tools/Intrepid",
   "cf": 1,
-  "top": "img/top/intrepid.webp",
-  "topsrc": "https://starcitizen.tools/File%3AIntrepid_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AIntrepid_in_space_-_Above.jpg",
+  "top": "img/top/intrepid.webp"
  },
  "Bucaneer": {
   "variants": [
@@ -319,8 +319,8 @@
   "img": "img/bucaneer.webp",
   "page": "https://starcitizen.tools/Buccaneer",
   "cf": 1,
-  "top": "img/top/bucaneer.webp",
-  "topsrc": "https://starcitizen.tools/File%3ABuccaneer_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ABuccaneer_in_space_-_Above.jpg",
+  "top": "img/top/bucaneer.webp"
  },
  "Clipper": {
   "variants": [
@@ -333,8 +333,8 @@
   "img": "img/clipper.webp",
   "page": "https://starcitizen.tools/Clipper",
   "cf": 0.33899999999999997,
-  "top": "img/top/clipper.webp",
-  "topsrc": "https://starcitizen.tools/File%3AClipper_in_space_-_Above.png"
+  "topsrc": "https://starcitizen.tools/File%3AClipper_in_space_-_Above.png",
+  "top": "img/top/clipper.webp"
  },
  "Command Module (IC)": {
   "variants": [
@@ -361,8 +361,8 @@
   "img": "img/cutlass-variants.webp",
   "page": "https://starcitizen.tools/Cutlass_Black",
   "cf": 1,
-  "top": "img/top/cutlass-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3ACutlass_Black_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ACutlass_Black_in_space_-_Above.jpg",
+  "top": "img/top/cutlass-variants.webp"
  },
  "Cutter / Variants": {
   "variants": [
@@ -377,8 +377,8 @@
   "img": "img/cutter-variants.webp",
   "page": "https://starcitizen.tools/Cutter",
   "cf": 1,
-  "top": "img/top/cutter-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3ACutter_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ACutter_in_space_-_Above.jpg",
+  "top": "img/top/cutter-variants.webp"
  },
  "Golem": {
   "variants": [
@@ -391,8 +391,8 @@
   "img": "img/golem.webp",
   "page": "https://starcitizen.tools/Golem",
   "cf": 1,
-  "top": "img/top/golem.webp",
-  "topsrc": "https://starcitizen.tools/File%3AGolem_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AGolem_in_space_-_Above.jpg",
+  "top": "img/top/golem.webp"
  },
  "Golem OX": {
   "variants": [
@@ -405,8 +405,8 @@
   "img": "img/golem-ox.webp",
   "page": "https://starcitizen.tools/Golem_OX",
   "cf": 1,
-  "top": "img/top/golem-ox.webp",
-  "topsrc": "https://starcitizen.tools/File%3AGolem_OX_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AGolem_OX_in_space_-_Above.jpg",
+  "top": "img/top/golem-ox.webp"
  },
  "Herald": {
   "variants": [
@@ -419,8 +419,8 @@
   "img": "img/herald.webp",
   "page": "https://starcitizen.tools/Herald",
   "cf": 1,
-  "top": "img/top/herald.webp",
-  "topsrc": "https://starcitizen.tools/File%3AHerald_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AHerald_in_space_-_Above.jpg",
+  "top": "img/top/herald.webp"
  },
  "Marauder": {
   "variants": [
@@ -433,8 +433,8 @@
   "img": "img/marauder.webp",
   "page": "https://starcitizen.tools/Marauder",
   "cf": 1,
-  "top": "img/top/marauder.webp",
-  "topsrc": "official Marauder top view, supplied by the user"
+  "topsrc": "official Marauder top view, supplied by the user",
+  "top": "img/top/marauder.webp"
  },
  "Pitbull": {
   "variants": [
@@ -447,8 +447,8 @@
   "img": "img/pitbull.webp",
   "page": "https://starcitizen.tools/Pitbull",
   "cf": 1,
-  "top": "img/top/pitbull.webp",
-  "topsrc": "https://starcitizen.tools/File%3APitbull_3D_model_-_Above.png"
+  "topsrc": "https://starcitizen.tools/File%3APitbull_3D_model_-_Above.png",
+  "top": "img/top/pitbull.webp"
  },
  "Vulture": {
   "variants": [
@@ -461,8 +461,8 @@
   "img": "img/vulture.webp",
   "page": "https://starcitizen.tools/Vulture",
   "cf": 1,
-  "top": "img/top/vulture.webp",
-  "topsrc": "https://starcitizen.tools/File%3AVulture_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AVulture_in_space_-_Above.jpg",
+  "top": "img/top/vulture.webp"
  },
  "Prowler": {
   "variants": [
@@ -475,8 +475,8 @@
   "img": "img/prowler.webp",
   "page": "https://starcitizen.tools/Prowler",
   "cf": 1,
-  "top": "img/top/prowler.webp",
-  "topsrc": "https://starcitizen.tools/File%3AProwler_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AProwler_in_space_-_Above.jpg",
+  "top": "img/top/prowler.webp"
  },
  "Prowler Utility": {
   "variants": [
@@ -489,8 +489,8 @@
   "img": "img/prowler-utility.webp",
   "page": "https://starcitizen.tools/Prowler_Utility",
   "cf": 1,
-  "top": "img/top/prowler-utility.webp",
-  "topsrc": "https://starcitizen.tools/File%3AProwler_Utility_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AProwler_Utility_in_space_-_Above.jpg",
+  "top": "img/top/prowler-utility.webp"
  },
  "Talon": {
   "variants": [
@@ -504,8 +504,8 @@
   "img": "img/talon.webp",
   "page": "https://starcitizen.tools/Talon",
   "cf": 1,
-  "top": "img/top/talon.webp",
-  "topsrc": "https://starcitizen.tools/File%3ATalon_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ATalon_in_space_-_Above.jpg",
+  "top": "img/top/talon.webp"
  },
  "Hyun": {
   "variants": [
@@ -540,8 +540,8 @@
   "img": "img/shiv.webp",
   "page": "https://starcitizen.tools/Shiv",
   "cf": 1,
-  "top": "img/top/shiv.webp",
-  "topsrc": "https://starcitizen.tools/File%3AShiv_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AShiv_in_space_-_Above.jpg",
+  "top": "img/top/shiv.webp"
  },
  "Merlin": {
   "variants": [
@@ -554,8 +554,8 @@
   "img": "img/merlin.webp",
   "page": "https://starcitizen.tools/P-52_Merlin",
   "cf": 1,
-  "top": "img/top/merlin.webp",
-  "topsrc": "https://starcitizen.tools/File%3AP-52_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AP-52_in_space_-_Above.jpg",
+  "top": "img/top/merlin.webp"
  },
  "Archimedes": {
   "variants": [
@@ -568,8 +568,8 @@
   "img": "img/archimedes.webp",
   "page": "https://starcitizen.tools/P-72_Archimedes",
   "cf": 1,
-  "top": "img/top/archimedes.webp",
-  "topsrc": "https://starcitizen.tools/File%3AP72_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AP72_in_space_-_Above.jpg",
+  "top": "img/top/archimedes.webp"
  },
  "L-21 / L-22": {
   "variants": [
@@ -583,8 +583,8 @@
   "img": "img/l-21-l-22.webp",
   "page": "https://starcitizen.tools/L-21_Wolf",
   "cf": 1,
-  "top": "img/top/l-21-l-22.webp",
-  "topsrc": "https://starcitizen.tools/File%3AL-21_Wolf_3D_model_-_Above.png"
+  "topsrc": "https://starcitizen.tools/File%3AL-21_Wolf_3D_model_-_Above.png",
+  "top": "img/top/l-21-l-22.webp"
  },
  "S-65 Stingray": {
   "variants": [
@@ -610,8 +610,8 @@
   "img": "img/fury-variants.webp",
   "page": "https://starcitizen.tools/Fury",
   "cf": 1,
-  "top": "img/top/fury-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3AFury_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AFury_in_space_-_Above.jpg",
+  "top": "img/top/fury-variants.webp"
  },
  "Guardian / QI": {
   "variants": [
@@ -625,8 +625,8 @@
   "img": "img/guardian-qi.webp",
   "page": "https://starcitizen.tools/Guardian",
   "cf": 1,
-  "top": "img/top/guardian-qi.webp",
-  "topsrc": "https://starcitizen.tools/File%3AGuardian_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AGuardian_in_space_-_Above.jpg",
+  "top": "img/top/guardian-qi.webp"
  },
  "Guardian MX": {
   "variants": [
@@ -639,8 +639,8 @@
   "img": "img/guardian-mx.webp",
   "page": "https://starcitizen.tools/Guardian_MX",
   "cf": 1,
-  "top": "img/top/guardian-mx.webp",
-  "topsrc": "https://starcitizen.tools/File%3AGuardian_MX_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AGuardian_MX_in_space_-_Above.jpg",
+  "top": "img/top/guardian-mx.webp"
  },
  "Razor / variants": {
   "variants": [
@@ -655,8 +655,8 @@
   "img": "img/razor-variants.webp",
   "page": "https://starcitizen.tools/Razor",
   "cf": 1,
-  "top": "img/top/razor-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3AMirai_Razor_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AMirai_Razor_in_space_-_Above.jpg",
+  "top": "img/top/razor-variants.webp"
  },
  "Fortune": {
   "variants": [
@@ -669,8 +669,8 @@
   "img": "img/fortune.webp",
   "page": "https://starcitizen.tools/Fortune",
   "cf": 1,
-  "top": "img/top/fortune.webp",
-  "topsrc": "https://starcitizen.tools/File%3AFortune_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AFortune_in_space_-_Above.jpg",
+  "top": "img/top/fortune.webp"
  },
  "Freelancer / MIS / DUR": {
   "variants": [
@@ -685,8 +685,8 @@
   "img": "img/freelancer-mis-dur.webp",
   "page": "https://starcitizen.tools/Freelancer",
   "cf": 1,
-  "top": "img/top/freelancer-mis-dur.webp",
-  "topsrc": "https://starcitizen.tools/File%3AFreelancer_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AFreelancer_in_space_-_Above.jpg",
+  "top": "img/top/freelancer-mis-dur.webp"
  },
  "Hull-A": {
   "variants": [
@@ -699,8 +699,8 @@
   "img": "img/hull-a.webp",
   "page": "https://starcitizen.tools/Hull_A",
   "cf": 1,
-  "top": "img/top/hull-a.webp",
-  "topsrc": "https://starcitizen.tools/File%3AHull-A_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AHull-A_in_space_-_Above.jpg",
+  "top": "img/top/hull-a.webp"
  },
  "Hull-B": {
   "variants": [
@@ -713,8 +713,8 @@
   "img": "img/hull-b.webp",
   "page": "https://starcitizen.tools/Hull_B",
   "cf": 1,
-  "top": "img/top/hull-b.webp",
-  "topsrc": "https://starcitizen.tools/File%3AHull_B_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AHull_B_in_space_-_Above.jpg",
+  "top": "img/top/hull-b.webp"
  },
  "Prospector": {
   "variants": [
@@ -727,8 +727,8 @@
   "img": "img/prospector.webp",
   "page": "https://starcitizen.tools/Prospector",
   "cf": 1,
-  "top": "img/top/prospector.webp",
-  "topsrc": "https://starcitizen.tools/File%3AProspector_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AProspector_in_space_-_Above.jpg",
+  "top": "img/top/prospector.webp"
  },
  "Reliant / Variants": {
   "variants": [
@@ -742,7 +742,10 @@
   "H": 4.5,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/reliant-variants.webp",
-  "page": "https://starcitizen.tools/Reliant_Kore"
+  "page": "https://starcitizen.tools/Reliant_Kore",
+  "cf": 1,
+  "topsrc": "scorg.tools ship 90 top view",
+  "top": "img/top/reliant-variants.webp"
  },
  "Starlite": {
   "variants": [
@@ -755,8 +758,8 @@
   "img": "img/starlite.webp",
   "page": "https://starcitizen.tools/Starlite",
   "cf": 1,
-  "top": "img/top/starlite.webp",
-  "topsrc": "https://starcitizen.tools/File%3AStarlite_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AStarlite_in_space_-_Above.jpg",
+  "top": "img/top/starlite.webp"
  },
  "100i / Variants": {
   "variants": [
@@ -771,8 +774,8 @@
   "img": "img/100i-variants.webp",
   "page": "https://starcitizen.tools/100i",
   "cf": 1,
-  "top": "img/top/100i-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3A100i_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3A100i_in_space_-_Above.jpg",
+  "top": "img/top/100i-variants.webp"
  },
  "300i / Variants": {
   "variants": [
@@ -788,8 +791,8 @@
   "img": "img/300i-variants.webp",
   "page": "https://starcitizen.tools/300i",
   "cf": 1,
-  "top": "img/top/300i-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3A300i_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3A300i_in_space_-_Above.jpg",
+  "top": "img/top/300i-variants.webp"
  },
  "85X": {
   "variants": [
@@ -802,8 +805,8 @@
   "img": "img/85x.webp",
   "page": "https://starcitizen.tools/85X",
   "cf": 1,
-  "top": "img/top/85x.webp",
-  "topsrc": "https://starcitizen.tools/File%3A85x_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3A85x_in_space_-_Above.jpg",
+  "top": "img/top/85x.webp"
  },
  "M50": {
   "variants": [
@@ -816,8 +819,8 @@
   "img": "img/m50.webp",
   "page": "https://starcitizen.tools/M50",
   "cf": 1,
-  "top": "img/top/m50.webp",
-  "topsrc": "https://starcitizen.tools/File%3AM50_in_Space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AM50_in_Space_-_Above.jpg",
+  "top": "img/top/m50.webp"
  },
  "M80": {
   "variants": [
@@ -830,8 +833,8 @@
   "img": "img/m80.webp",
   "page": "https://starcitizen.tools/M80",
   "cf": 1,
-  "top": "img/top/m80.webp",
-  "topsrc": "https://starcitizen.tools/File%3AM80_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AM80_in_space_-_Above.jpg",
+  "top": "img/top/m80.webp"
  },
  "Aurora MkI": {
   "variants": [
@@ -849,8 +852,8 @@
   "img": "img/aurora-mki.webp",
   "page": "https://starcitizen.tools/Aurora_Mk_I_ES",
   "cf": 1,
-  "top": "img/top/aurora-mki.webp",
-  "topsrc": "https://starcitizen.tools/File%3AAurora_ES_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AAurora_ES_in_space_-_Above.jpg",
+  "top": "img/top/aurora-mki.webp"
  },
  "Aurora MkII": {
   "variants": [
@@ -863,8 +866,8 @@
   "img": "img/aurora-mkii.webp",
   "page": "https://starcitizen.tools/Aurora_Mk_II",
   "cf": 1,
-  "top": "img/top/aurora-mkii.webp",
-  "topsrc": "https://starcitizen.tools/File%3AAurora_Mk_II_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AAurora_Mk_II_in_space_-_Above.jpg",
+  "top": "img/top/aurora-mkii.webp"
  },
  "Meteor": {
   "variants": [
@@ -875,7 +878,10 @@
   "H": 7.5,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/meteor.webp",
-  "page": "https://starcitizen.tools/Meteor"
+  "page": "https://starcitizen.tools/Meteor",
+  "cf": 1,
+  "top": "img/top/meteor.webp",
+  "topsrc": "scorg.tools ship 301 top view"
  },
  "Mantis": {
   "variants": [
@@ -888,8 +894,8 @@
   "img": "img/mantis.webp",
   "page": "https://starcitizen.tools/Mantis",
   "cf": 1,
-  "top": "img/top/mantis.webp",
-  "topsrc": "https://starcitizen.tools/File%3AMantis_in_Space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AMantis_in_Space_-_Above.jpg",
+  "top": "img/top/mantis.webp"
  },
  "Salvation": {
   "variants": [
@@ -902,8 +908,8 @@
   "img": "img/salvation.webp",
   "page": "https://starcitizen.tools/Salvation",
   "cf": 1,
-  "top": "img/top/salvation.webp",
-  "topsrc": "https://starcitizen.tools/File%3ASalvation_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ASalvation_in_space_-_Above.jpg",
+  "top": "img/top/salvation.webp"
  },
  "Scorpius": {
   "variants": [
@@ -917,8 +923,8 @@
   "img": "img/scorpius.webp",
   "page": "https://starcitizen.tools/Scorpius",
   "cf": 1,
-  "top": "img/top/scorpius.webp",
-  "topsrc": "https://starcitizen.tools/File%3AScorpius_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AScorpius_in_space_-_Above.jpg",
+  "top": "img/top/scorpius.webp"
  },
  "Skylark": {
   "variants": [
@@ -943,8 +949,8 @@
   "img": "img/zeus-variants.webp",
   "page": "https://starcitizen.tools/Zeus_Mk_II_ES",
   "cf": 1,
-  "top": "img/top/zeus-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3AZeus_MkII_ES_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AZeus_MkII_ES_in_space_-_Above.jpg",
+  "top": "img/top/zeus-variants.webp"
  },
  "Blade": {
   "variants": [
@@ -955,7 +961,10 @@
   "H": 5.5,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/blade.webp",
-  "page": "https://starcitizen.tools/Blade"
+  "page": "https://starcitizen.tools/Blade",
+  "cf": 1,
+  "topsrc": "scorg.tools ship 108 top view",
+  "top": "img/top/blade.webp"
  },
  "Defender": {
   "variants": [
@@ -968,8 +977,8 @@
   "img": "img/defender.webp",
   "page": "https://starcitizen.tools/Defender",
   "cf": 1,
-  "top": "img/top/defender.webp",
-  "topsrc": "https://starcitizen.tools/File%3ADefender_in_Space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ADefender_in_Space_-_Above.jpg",
+  "top": "img/top/defender.webp"
  },
  "Glaive": {
   "variants": [
@@ -980,7 +989,10 @@
   "H": 9,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/glaive.webp",
-  "page": "https://starcitizen.tools/Glaive"
+  "page": "https://starcitizen.tools/Glaive",
+  "cf": 1,
+  "topsrc": "scorg.tools ship 93 top view",
+  "top": "img/top/glaive.webp"
  },
  "Khartu-al": {
   "variants": [
@@ -991,7 +1003,10 @@
   "H": 8.75,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/khartu-al.webp",
-  "page": "https://starcitizen.tools/Khartu-al"
+  "page": "https://starcitizen.tools/Khartu-al",
+  "cf": 1,
+  "topsrc": "scorg.tools ship 35 top view",
+  "top": "img/top/khartu-al.webp"
  },
  "San'tok.yāi": {
   "variants": [
@@ -1004,8 +1019,8 @@
   "img": "img/san-tok-y-i.webp",
   "page": "https://starcitizen.tools/San%27tok.y%C4%81i",
   "cf": 1,
-  "top": "img/top/san-tok-y-i.webp",
-  "topsrc": "https://starcitizen.tools/File%3ASan%27Tok.Yai_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ASan%27Tok.Yai_in_space_-_Above.jpg",
+  "top": "img/top/san-tok-y-i.webp"
  },
  "Scythe": {
   "variants": [
@@ -1016,7 +1031,10 @@
   "H": 9,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/scythe.webp",
-  "page": "https://starcitizen.tools/Scythe"
+  "page": "https://starcitizen.tools/Scythe",
+  "cf": 1,
+  "topsrc": "scorg.tools ship 26 top view",
+  "top": "img/top/scythe.webp"
  },
  "Ballista": {
   "variants": [
@@ -1029,8 +1047,8 @@
   "img": "img/ballista.webp",
   "page": "https://starcitizen.tools/Ballista",
   "cf": 1,
-  "top": "img/top/ballista.webp",
-  "topsrc": "https://starcitizen.tools/File%3ABallista_in_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ABallista_in_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg",
+  "top": "img/top/ballista.webp"
  },
  "Centurion": {
   "variants": [
@@ -1043,8 +1061,8 @@
   "img": "img/centurion.webp",
   "page": "https://starcitizen.tools/Centurion",
   "cf": 1,
-  "top": "img/top/centurion.webp",
-  "topsrc": "https://starcitizen.tools/File%3ACenturion_-_Above.png"
+  "topsrc": "https://starcitizen.tools/File%3ACenturion_-_Above.png",
+  "top": "img/top/centurion.webp"
  },
  "Spartan": {
   "variants": [
@@ -1057,8 +1075,8 @@
   "img": "img/spartan.webp",
   "page": "https://starcitizen.tools/Spartan",
   "cf": 1,
-  "top": "img/top/spartan.webp",
-  "topsrc": "https://starcitizen.tools/File%3ASpartan_in_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ASpartan_in_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg",
+  "top": "img/top/spartan.webp"
  },
  "Nox": {
   "variants": [
@@ -1072,8 +1090,8 @@
   "img": "img/nox.webp",
   "page": "https://starcitizen.tools/Nox",
   "cf": 1,
-  "top": "img/top/nox.webp",
-  "topsrc": "https://starcitizen.tools/File%3ANox_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ANox_in_space_-_Above.jpg",
+  "top": "img/top/nox.webp"
  },
  "ATLS / GEO / ITKI": {
   "variants": [
@@ -1089,8 +1107,8 @@
   "img": "img/atls-geo-itki.webp",
   "page": "https://starcitizen.tools/ATLS",
   "cf": 1,
-  "top": "img/top/atls-geo-itki.webp",
-  "topsrc": "https://starcitizen.tools/File%3AATLS_in-game_hangar_cutout_-_Above.png"
+  "topsrc": "https://starcitizen.tools/File%3AATLS_in-game_hangar_cutout_-_Above.png",
+  "top": "img/top/atls-geo-itki.webp"
  },
  "CSV-SM": {
   "variants": [
@@ -1103,8 +1121,8 @@
   "img": "img/csv-sm.webp",
   "page": "https://starcitizen.tools/CSV-SM",
   "cf": 1,
-  "top": "img/top/csv-sm.webp",
-  "topsrc": "https://starcitizen.tools/File%3ACSV-SM_in_hangar_-_In-game_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ACSV-SM_in_hangar_-_In-game_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg",
+  "top": "img/top/csv-sm.webp"
  },
  "Hoverquad": {
   "variants": [
@@ -1117,8 +1135,8 @@
   "img": "img/hoverquad.webp",
   "page": "https://starcitizen.tools/HoverQuad",
   "cf": 1,
-  "top": "img/top/hoverquad.webp",
-  "topsrc": "https://starcitizen.tools/File%3AHoverQuad_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AHoverQuad_in_space_-_Above.jpg",
+  "top": "img/top/hoverquad.webp"
  },
  "Dragonfly": {
   "variants": [
@@ -1132,8 +1150,8 @@
   "img": "img/dragonfly.webp",
   "page": "https://starcitizen.tools/Dragonfly",
   "cf": 1,
-  "top": "img/top/dragonfly.webp",
-  "topsrc": "https://starcitizen.tools/File%3ADragonfly_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ADragonfly_in_space_-_Above.jpg",
+  "top": "img/top/dragonfly.webp"
  },
  "Mule": {
   "variants": [
@@ -1146,8 +1164,8 @@
   "img": "img/mule.webp",
   "page": "https://starcitizen.tools/Mule",
   "cf": 1,
-  "top": "img/top/mule.webp",
-  "topsrc": "https://starcitizen.tools/File%3AMule_in_garage_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AMule_in_garage_-_Above.jpg",
+  "top": "img/top/mule.webp"
  },
  "MDC (PDC)": {
   "variants": [
@@ -1158,7 +1176,10 @@
   "H": 5,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/mdc-pdc.webp",
-  "page": "https://starcitizen.tools/MDC"
+  "page": "https://starcitizen.tools/MDC",
+  "cf": 1,
+  "top": "img/top/mdc-pdc.webp",
+  "topsrc": "scorg.tools ship 306 top view"
  },
  "MTC": {
   "variants": [
@@ -1171,8 +1192,8 @@
   "img": "img/mtc.webp",
   "page": "https://starcitizen.tools/MTC",
   "cf": 1,
-  "top": "img/top/mtc.webp",
-  "topsrc": "https://starcitizen.tools/File%3AMTC_in_hangar_-_Above_-_Cutout_SCT_Stripe_BG.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AMTC_in_hangar_-_Above_-_Cutout_SCT_Stripe_BG.jpg",
+  "top": "img/top/mtc.webp"
  },
  "PTV (Golf cart)": {
   "variants": [
@@ -1183,7 +1204,10 @@
   "H": 2.2,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/ptv-golf-cart.webp",
-  "page": "https://starcitizen.tools/PTV"
+  "page": "https://starcitizen.tools/PTV",
+  "cf": 1,
+  "top": "img/top/ptv-golf-cart.webp",
+  "topsrc": "scorg.tools ship 215 top view"
  },
  "ROC": {
   "variants": [
@@ -1196,8 +1220,8 @@
   "img": "img/roc.webp",
   "page": "https://starcitizen.tools/ROC",
   "cf": 1,
-  "top": "img/top/roc.webp",
-  "topsrc": "https://starcitizen.tools/File%3AROC_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AROC_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg",
+  "top": "img/top/roc.webp"
  },
  "ROC-DS": {
   "variants": [
@@ -1210,8 +1234,8 @@
   "img": "img/roc-ds.webp",
   "page": "https://starcitizen.tools/ROC-DS",
   "cf": 1,
-  "top": "img/top/roc-ds.webp",
-  "topsrc": "https://starcitizen.tools/File%3AROC-DS_in-game_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AROC-DS_in-game_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg",
+  "top": "img/top/roc-ds.webp"
  },
  "STV (buggy)": {
   "variants": [
@@ -1222,7 +1246,10 @@
   "H": 3.5,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/stv-buggy.webp",
-  "page": "https://starcitizen.tools/STV"
+  "page": "https://starcitizen.tools/STV",
+  "cf": 1,
+  "top": "img/top/stv-buggy.webp",
+  "topsrc": "scorg.tools ship 240 top view"
  },
  "UTV (big buggy)": {
   "variants": [
@@ -1247,8 +1274,8 @@
   "img": "img/pulse-lx.webp",
   "page": "https://starcitizen.tools/Pulse",
   "cf": 1,
-  "top": "img/top/pulse-lx.webp",
-  "topsrc": "https://starcitizen.tools/File%3APulse_in_hangar_-_In-game_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3APulse_in_hangar_-_In-game_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg",
+  "top": "img/top/pulse-lx.webp"
  },
  "G12 / A": {
   "variants": [],
@@ -1257,7 +1284,10 @@
   "H": 2.75,
   "dsrc": "starcitizen.tools G12 infobox (not in game data)",
   "img": "img/g12-a.webp",
-  "page": "https://starcitizen.tools/G12"
+  "page": "https://starcitizen.tools/G12",
+  "cf": 1,
+  "top": "img/top/g12-a.webp",
+  "topsrc": "scorg.tools ship 208 top view"
  },
  "X1 / Variants": {
   "variants": [
@@ -1272,8 +1302,8 @@
   "img": "img/x1-variants.webp",
   "page": "https://starcitizen.tools/X1",
   "cf": 1,
-  "top": "img/top/x1-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3AX1_in_space_-_Above_2.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AX1_in_space_-_Above_2.jpg",
+  "top": "img/top/x1-variants.webp"
  },
  "Lynx": {
   "variants": [
@@ -1286,8 +1316,8 @@
   "img": "img/lynx.webp",
   "page": "https://starcitizen.tools/Lynx",
   "cf": 1,
-  "top": "img/top/lynx.webp",
-  "topsrc": "https://starcitizen.tools/File%3ALynx_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ALynx_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg",
+  "top": "img/top/lynx.webp"
  },
  "Ursa": {
   "variants": [
@@ -1302,8 +1332,8 @@
   "img": "img/ursa.webp",
   "page": "https://starcitizen.tools/Ursa",
   "cf": 1,
-  "top": "img/top/ursa.webp",
-  "topsrc": "https://starcitizen.tools/File%3AUrsa_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AUrsa_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg",
+  "top": "img/top/ursa.webp"
  },
  "Cyclone / Variants": {
   "variants": [
@@ -1320,8 +1350,8 @@
   "img": "img/cyclone-variants.webp",
   "page": "https://starcitizen.tools/Cyclone",
   "cf": 1,
-  "top": "img/top/cyclone-variants.webp",
-  "topsrc": "https://starcitizen.tools/File%3ACyclone_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ACyclone_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg",
+  "top": "img/top/cyclone-variants.webp"
  },
  "Cyclone MT": {
   "variants": [
@@ -1334,8 +1364,8 @@
   "img": "img/cyclone-mt.webp",
   "page": "https://starcitizen.tools/Cyclone_MT",
   "cf": 1,
-  "top": "img/top/cyclone-mt.webp",
-  "topsrc": "https://starcitizen.tools/File%3ACyclone_MT_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ACyclone_MT_on_Lyria_-_Above_-_Cutout_SCT_Stripe_BG.jpg",
+  "top": "img/top/cyclone-mt.webp"
  },
  "Nova": {
   "variants": [
@@ -1346,7 +1376,10 @@
   "H": 11,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/nova.webp",
-  "page": "https://starcitizen.tools/Nova"
+  "page": "https://starcitizen.tools/Nova",
+  "cf": 1,
+  "top": "img/top/nova.webp",
+  "topsrc": "scorg.tools ship 154 top view"
  },
  "Storm": {
   "variants": [
@@ -1359,8 +1392,8 @@
   "img": "img/storm.webp",
   "page": "https://starcitizen.tools/Storm",
   "cf": 1,
-  "top": "img/top/storm.webp",
-  "topsrc": "https://starcitizen.tools/File%3AStorm_3D_concept_-_Above.png"
+  "topsrc": "https://starcitizen.tools/File%3AStorm_3D_concept_-_Above.png",
+  "top": "img/top/storm.webp"
  },
  "Storm AA": {
   "variants": [
@@ -1373,8 +1406,8 @@
   "img": "img/storm-aa.webp",
   "page": "https://starcitizen.tools/Storm_AA",
   "cf": 1,
-  "top": "img/top/storm-aa.webp",
-  "topsrc": "https://starcitizen.tools/File%3AStorm_AA_on_Calliope_-_Above_-_Cutout_SCT_Stripe_BG.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AStorm_AA_on_Calliope_-_Above_-_Cutout_SCT_Stripe_BG.jpg",
+  "top": "img/top/storm-aa.webp"
  },
  "F7C Hornet Wildfire Mk I": {
   "variants": [
@@ -1387,8 +1420,8 @@
   "img": "img/f7c-hornet-wildfire-mk-i.webp",
   "page": "https://starcitizen.tools/F7C_Hornet_Wildfire_Mk_I",
   "cf": 1,
-  "top": "img/top/f7c-hornet-wildfire-mk-i.webp",
-  "topsrc": "https://starcitizen.tools/File%3AF7C_Hornet_Wildfire_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AF7C_Hornet_Wildfire_in_space_-_Above.jpg",
+  "top": "img/top/f7c-hornet-wildfire-mk-i.webp"
  },
  "F7C-R Hornet Tracker Mk I": {
   "variants": [
@@ -1401,8 +1434,8 @@
   "img": "img/f7c-r-hornet-tracker-mk-i.webp",
   "page": "https://starcitizen.tools/F7C-R_Hornet_Tracker_Mk_I",
   "cf": 1,
-  "top": "img/top/f7c-r-hornet-tracker-mk-i.webp",
-  "topsrc": "https://starcitizen.tools/File%3AF7C-R_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AF7C-R_in_space_-_Above.jpg",
+  "top": "img/top/f7c-r-hornet-tracker-mk-i.webp"
  },
  "F7C-S Hornet Ghost Mk I": {
   "variants": [
@@ -1415,8 +1448,8 @@
   "img": "img/f7c-s-hornet-ghost-mk-i.webp",
   "page": "https://starcitizen.tools/F7C-S_Hornet_Ghost_Mk_I",
   "cf": 1,
-  "top": "img/top/f7c-s-hornet-ghost-mk-i.webp",
-  "topsrc": "https://starcitizen.tools/File%3AF7C-S_Hornet_Ghost_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AF7C-S_Hornet_Ghost_in_space_-_Above.jpg",
+  "top": "img/top/f7c-s-hornet-ghost-mk-i.webp"
  },
  "Golem Alliance": {
   "variants": [
@@ -1429,8 +1462,8 @@
   "img": "img/golem-alliance.webp",
   "page": "https://starcitizen.tools/Golem",
   "cf": 1,
-  "top": "img/top/golem-alliance.webp",
-  "topsrc": "https://starcitizen.tools/File%3AGolem_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AGolem_in_space_-_Above.jpg",
+  "top": "img/top/golem-alliance.webp"
  },
  "HM6 Ballista Dunestalker": {
   "variants": [
@@ -1443,8 +1476,8 @@
   "img": "img/hm6-ballista-dunestalker.webp",
   "page": "https://starcitizen.tools/Ballista",
   "cf": 1,
-  "top": "img/top/hm6-ballista-dunestalker.webp",
-  "topsrc": "https://starcitizen.tools/File%3ABallista_in_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ABallista_in_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg",
+  "top": "img/top/hm6-ballista-dunestalker.webp"
  },
  "HM6 Ballista Snowblind": {
   "variants": [
@@ -1457,8 +1490,8 @@
   "img": "img/hm6-ballista-snowblind.webp",
   "page": "https://starcitizen.tools/Ballista",
   "cf": 1,
-  "top": "img/top/hm6-ballista-snowblind.webp",
-  "topsrc": "https://starcitizen.tools/File%3ABallista_in_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3ABallista_in_hangar_cutout_-_Stripe_BG_SCT_logo_-_Above.jpg",
+  "top": "img/top/hm6-ballista-snowblind.webp"
  },
  "MISC Prospector Alliance": {
   "variants": [
@@ -1471,8 +1504,8 @@
   "img": "img/misc-prospector-alliance.webp",
   "page": "https://starcitizen.tools/Prospector",
   "cf": 1,
-  "top": "img/top/misc-prospector-alliance.webp",
-  "topsrc": "https://starcitizen.tools/File%3AProspector_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AProspector_in_space_-_Above.jpg",
+  "top": "img/top/misc-prospector-alliance.webp"
  },
  "MOLE": {
   "variants": [
@@ -1485,8 +1518,8 @@
   "img": "img/mole.webp",
   "page": "https://starcitizen.tools/MOLE",
   "cf": 1,
-  "top": "img/top/mole.webp",
-  "topsrc": "https://starcitizen.tools/File%3AMole_in_Space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AMole_in_Space_-_Above.jpg",
+  "top": "img/top/mole.webp"
  },
  "MOTH": {
   "variants": [
@@ -1499,8 +1532,8 @@
   "img": "img/moth.webp",
   "page": "https://starcitizen.tools/MOTH",
   "cf": 1,
-  "top": "img/top/moth.webp",
-  "topsrc": "https://starcitizen.tools/File%3AMOTH_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AMOTH_in_space_-_Above.jpg",
+  "top": "img/top/moth.webp"
  },
  "RAFT": {
   "variants": [
@@ -1511,7 +1544,10 @@
   "H": 12,
   "dsrc": "game data via api.star-citizen.wiki",
   "img": "img/raft.webp",
-  "page": "https://starcitizen.tools/RAFT"
+  "page": "https://starcitizen.tools/RAFT",
+  "cf": 1,
+  "top": "img/top/raft.webp",
+  "topsrc": "scorg.tools ship 226 top view"
  },
  "Valkyrie": {
   "variants": [
@@ -1524,7 +1560,7 @@
   "img": "img/valkyrie.webp",
   "page": "https://starcitizen.tools/Valkyrie",
   "cf": 1,
-  "top": "img/top/valkyrie.webp",
-  "topsrc": "https://starcitizen.tools/File%3AValkyrie_in_space_-_Above.jpg"
+  "topsrc": "https://starcitizen.tools/File%3AValkyrie_in_space_-_Above.jpg",
+  "top": "img/top/valkyrie.webp"
  }
 }

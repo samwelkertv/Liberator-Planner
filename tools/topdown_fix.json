@@ -3,10 +3,16 @@
   "file": "File:Gladius in space - Above.jpg"
  },
  "Reliant / Variants": {
-  "skip": true
+  "file": "local:tools/img_src/scorg/90.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 90 top view",
+  "alpha": true
  },
  "Khartu-al": {
-  "skip": true
+  "file": "local:tools/img_src/scorg/35.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 35 top view",
+  "alpha": true
  },
  "Ursa": {
   "file": "File:Ursa on Lyria - Above - Cutout SCT Stripe BG.jpg"
@@ -15,25 +21,43 @@
   "file": "File:Cyclone on Lyria - Above - Cutout SCT Stripe BG.jpg"
  },
  "Glaive": {
-  "skip": true
+  "file": "local:tools/img_src/scorg/93.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 93 top view",
+  "alpha": true
  },
  "Scythe": {
-  "skip": true
+  "file": "local:tools/img_src/scorg/26.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 26 top view",
+  "alpha": true
  },
  "Blade": {
-  "skip": true
+  "file": "local:tools/img_src/scorg/108.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 108 top view",
+  "alpha": true
  },
  "Pitbull": {
   "texture": 25
  },
  "Meteor": {
-  "skip": true
+  "file": "local:tools/img_src/scorg/301.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 301 top view",
+  "alpha": true
  },
  "STV (buggy)": {
-  "skip": true
+  "file": "local:tools/img_src/scorg/240.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 240 top view",
+  "alpha": true
  },
  "PTV (Golf cart)": {
-  "skip": true
+  "file": "local:tools/img_src/scorg/215.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 215 top view",
+  "alpha": true
  },
  "ATLS / GEO / ITKI": {
   "rot": 90
@@ -49,5 +73,29 @@
   "bluebg": 30,
   "rot": 270,
   "credit": "official Marauder top view, supplied by the user"
+ },
+ "Nova": {
+  "file": "local:tools/img_src/scorg/154.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 154 top view",
+  "alpha": true
+ },
+ "G12 / A": {
+  "file": "local:tools/img_src/scorg/208.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 208 top view",
+  "alpha": true
+ },
+ "RAFT": {
+  "file": "local:tools/img_src/scorg/226.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 226 top view",
+  "alpha": true
+ },
+ "MDC (PDC)": {
+  "file": "local:tools/img_src/scorg/306.webp",
+  "rot": 270,
+  "credit": "scorg.tools ship 306 top view",
+  "alpha": true
  }
 }

@@ -135,7 +135,10 @@ def main(montage=None):
             cp = os.path.join(CACHE, slug(t) + os.path.splitext(u[t].split("?")[0])[1])
             if not os.path.exists(cp):
                 open(cp, "wb").write(get(u[t]))
-        if "bluebg" in fix.get(k, {}):
+        if fix.get(k, {}).get("alpha"):  # already transparent (scorg.tools): just crop to the ship
+            raw = Image.open(cp).convert("RGBA")
+            im = raw.crop(raw.getchannel("A").getbbox())
+        elif "bluebg" in fix.get(k, {}):
             im = cutout_blue(Image.open(cp), fix[k]["bluebg"])
         elif "texture" in fix.get(k, {}):
             im = cutout_texture(Image.open(cp), fix[k]["texture"])
