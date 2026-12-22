@@ -1,0 +1,15 @@
+{
+ "_note": "Ships and vehicles added after the fit sheet (Alpha 5.0.0, live 2026-12-19). Fit not tested: e/i 'untested'. Sizes per source [L, B, H]; 'standin' borrows a sibling's top view until a real one exists.",
+ "HM6 Auxilia": {"m": "Anvil", "k": "ground", "standin": "Centurion",
+  "S": {"store": [17, 7, 5.5], "wiki": [17, 7, 5.5]},
+  "src": {"store": "https://robertsspaceindustries.com/pledge/ships/auxilia/HM6-Auxilia", "wiki": "https://starcitizen.tools/HM6_Auxilia"}},
+ "MFC": {"m": "Greycat", "k": "ground", "standin": "MDC (PDC)",
+  "S": {"store": [7.1, 5.2, 3.9], "wiki": [8.75, 6, 5]},
+  "src": {"store": "https://robertsspaceindustries.com/pledge/ships/mfc/MFC", "wiki": "https://starcitizen.tools/MFC"}},
+ "M60": {"m": "Origin", "k": "ship", "standin": "M50",
+  "S": {"store": [11, 11.5, 3.5], "wiki": [11.75, 10.65, 2.2], "game": [11.5, 11, 3.5]},
+  "src": {"store": "https://robertsspaceindustries.com/pledge/ships/m60/M60", "wiki": "https://starcitizen.tools/M60"}},
+ "RAPTOR": {"m": "MISC", "k": "ground",
+  "S": {"store": [3.5, 2.5, 2.2]},
+  "src": {"store": "https://robertsspaceindustries.com/pledge/ships/raptor/RAPTOR"}}
+}

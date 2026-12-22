@@ -297,7 +297,8 @@ function vsz(n){const s=LD.ships[n];if(!s)return null;if(s.ds==='override')retur
 const sz=p=>{const d=byName(p.n),v=vsz(pv(p));return v||{L:d.L||4,B:d.B||3,H:d.H}};
 function dd(p){const d=byName(p.n),s=sz(p);return{l:s.L,b:s.B,fill:!!d.td}}
 function clampIn(p){if(p.v!=='internal')return;const mx=Math.min(...corners(p).map(c=>c[0]));if(mx<BAY.x0)p.x=+(p.x+BAY.x0-mx).toFixed(1)}
-const pdims=p=>{const s=sz(p),cf=byName(p.n).cf||1,sh=LD.ships[pv(p)];if(sh&&sh.landed)return `${m(s.L)} × ${m(s.B)}${s.H?' × '+m(s.H):''} m landed (wings folded; ${m(sh.spread)} m spread)`;return cf<1?`${m(s.L)} × ${m(s.B*cf)}${s.H?' × '+m(s.H):''} m landed (wings folded; ${m(s.B)} m spread)`:`${m(s.L)} × ${m(s.B)}${s.H?' × '+m(s.H):''} m`};
+const pdims=p=>{const si=byName(p.n).si;return pdims0(p)+(si?` · stand-in picture (${si})`:'')};
+const pdims0=p=>{const s=sz(p),cf=byName(p.n).cf||1,sh=LD.ships[pv(p)];if(sh&&sh.landed)return `${m(s.L)} × ${m(s.B)}${s.H?' × '+m(s.H):''} m landed (wings folded; ${m(sh.spread)} m spread)`;return cf<1?`${m(s.L)} × ${m(s.B*cf)}${s.H?' × '+m(s.H):''} m landed (wings folded; ${m(s.B)} m spread)`:`${m(s.L)} × ${m(s.B)}${s.H?' × '+m(s.H):''} m`};
 function corners(p){const z=dd(p),a=p.r*Math.PI/180,u=[Math.cos(a),Math.sin(a)],w=[-u[1],u[0]],l=z.l/2,b=z.b/2;return[[1,1],[1,-1],[-1,-1],[-1,1]].map(([i,j])=>[p.x+i*l*u[0]+j*b*w[0],p.y+i*l*u[1]+j*b*w[1]])}
 const MK={};function mask(d,k='ck'){if(!d[k])return null;if(MK[d.n+k])return MK[d.n+k];const[w,h,b64]=d[k].g,raw=atob(b64),a=new Uint8Array(w*h);for(let i=0;i<w*h;i++)a[i]=(raw.charCodeAt(i>>3)>>(7-(i&7)))&1;return MK[d.n+k]={w,h,a}}
 function shp(p,k='ck'){const d=byName(p.n),z=dd(p);if(d[k])return{l:z.l*(1+2*d[k].ph),b:z.b*(1+2*d[k].pw),m:mask(d,k)};const pd=Math.max(z.l,z.b)*(k==='cw'?15:5)/360;return{l:z.l+2*pd,b:z.b+2*pd,m:null}}
@@ -410,7 +411,9 @@ $('#exd').addEventListener('click',async()=>{if(!exBlob)return;const dl=await dl
 if(dl){try{await dl.save({filename:'liberator-plan.png',data:exBlob});flash('Image saved.')}catch(e){flash(e&&e.code==='declined'?'Save cancelled.':'Saving is not available here. Right-click or long-press the image instead.')}return}
 const a=document.createElement('a');a.href=URL.createObjectURL(exBlob);a.download='liberator-plan.png';document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)});
 $('#exx').addEventListener('click',()=>{try{$('#ex').close()}catch(e){$('#ex').removeAttribute('open')}});
-let DB=null,LOADS=[],curId=null,loadsReady=false,renId=null,delId=null;try{curId=localStorage.getItem('libcur')||null}catch(e){}
+let DB=null,LOADS=[],curId=null,loadsReady=false,renId=null,delId=null;
+const PRESETS=__PRESETS__;
+async function seedPresets(){let seen=[];try{seen=JSON.parse(localStorage.getItem('libseed')||'[]')}catch(e){}const add=PRESETS.filter(p=>!seen.includes(p.id)&&!LOADS.some(l=>l.id===p.id));for(const p of add){const st=clone(p.state);st.plan=(st.plan||[]).map(fixName).filter(q=>byName(q.n));if(await lwrite(p.id,{name:p.name,...st,updatedAt:Date.now(),isDefault:false}))seen.push(p.id)}try{localStorage.setItem('libseed',JSON.stringify(seen))}catch(e){}if(add.length)flash(`Added the “${add.map(p=>p.name).join('”, “')}” loadout. Open Loadouts to load it.`)}try{curId=localStorage.getItem('libcur')||null}catch(e){}
 const setCur=()=>{try{localStorage.setItem('libcur',curId||'')}catch(e){}renderLoads()};
 const snapState=()=>({plan:P.map(({id,...r})=>r),my:MY,stock:STOCK,extra:EXTRA,cost:COST,load:LOADO});
 const sig=o=>JSON.stringify([o.plan||[],o.my||{},o.stock||{},o.extra||[],o.cost||{},o.load||{}]);
@@ -453,7 +456,7 @@ async function saveFile(name,blob){const dl=await dlCap;if(dl){try{await dl.save
 const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
 (async()=>{const c=window.claude&&window.claude.use?await window.claude.use('db').catch(()=>null):null;loadsReady=true;let lc=null;if(!c){try{localStorage.setItem('libtest','1');lc=localDB()}catch(e){}}DB=c||lc;if(!DB){renderLoads();return}
 let first=true;DB.collection('loadouts').onSnapshot(qs=>{LOADS=qs.docs.map(d=>({id:d.id,...d.data()}));
-if(first&&!qs.metadata.fromCache){first=false;
+if(first&&!qs.metadata.fromCache){first=false;seedPresets();
 if(!LOADS.length){if(P.length||Object.keys(MY).length||Object.keys(STOCK).length||EXTRA.length){const id=lid();lwrite(id,{name:'Default',...snapState(),updatedAt:Date.now(),isDefault:true}).then(ok=>{if(ok){curId=id;setCur();flash('Saved your current plan as the “Default” loadout.')}seen=true})}else seen=true}
 else{if(!P.length&&!LOADS.some(l=>l.id===curId)){const d=LOADS.find(l=>l.isDefault)||LOADS[0];applyState(d);hist=new Hist();curId=d.id;setCur();flash(`Loaded your default loadout “${d.name}”.`)}seen=true}}
 renderLoads()},()=>{DB=null;renderLoads()})})();

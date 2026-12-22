@@ -305,3 +305,8 @@ A simple web app for planning which Star Citizen ships and vehicles go where on 
   - **Still no top view anywhere** (wiki or scorg): Command Module, Hyun, Basher, S-65 Stingray, Skylark, UTV.
   - **Share code:** Loadouts panel → Copy code / Load code. The code is `LP1.` + base64url(gzip(JSON of snapState)), with `LP0.` for uncompressed. Loading saves it as a new "Imported <date>" loadout.
 - **v28.1:** Skylark top view (official image supplied by the user, cut out from its grey background) and official size 7 × 6.5 × 3 m as an override (the store page says 6.5 × 4).
+- **v29 (Alpha 5.0.0):**
+  - **New vehicles** come from `tools/new_ships.json`: HM6 Auxilia, MFC, M60, RAPTOR. Fit is marked "Not tested". Sizes per source: Auxilia 17 × 7 × 5.5 (store and wiki agree); MFC 7.1 × 5.2 × 3.9 (store; the wiki's 8.75 × 6 × 5 copies the MTC); M60 11 × 11.5 × 3.5 (store; game 11.5 × 11 × 3.5; wiki 11.75 × 10.65 × 2.2); RAPTOR 3.5 × 2.5 × 2.2 (store).
+  - **Stand-in top views** until real ones exist: Auxilia uses the Centurion, MFC the MDC, M60 the M50. Their size label says "stand-in picture (X)". The RAPTOR is a plain box (no sibling).
+  - **PELICAN not added:** no size on the wiki or the RSI store, and the game-data API is still on 4.10.3.
+  - **Built-in loadouts:** `tools/presets.json` → `PRESETS`. They are added to each browser's Loadouts once (localStorage `libseed`), so a preset you delete stays deleted. The first preset is "Restock run (22 Dec 2026)", 16 ships, auto-placed with no collisions. Spots marked unknown were placed by search: M80 on the top deck facing aft, Super Hornet inside, M50 and Razor EX on the front pad.

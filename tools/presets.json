@@ -1,0 +1,210 @@
+[
+ {
+  "id": "preset-restock-2026-12-22",
+  "name": "Restock run (22 Dec 2026)",
+  "state": {
+   "plan": [
+    {
+     "u": "myfg9agx",
+     "n": "Cutter / Variants",
+     "v": "external",
+     "x": 18,
+     "y": -4,
+     "r": 30,
+     "f": {
+      "v": "Cutter",
+      "m": {}
+     }
+    },
+    {
+     "u": "f8f9o42p",
+     "n": "Golem OX",
+     "v": "external",
+     "x": 58,
+     "y": 0,
+     "r": 0,
+     "f": {
+      "v": "Golem OX",
+      "m": {}
+     }
+    },
+    {
+     "u": "n3jhldyi",
+     "n": "F7C-R Hornet Tracker Mk II / F7C-S Hornet Ghost Mk II",
+     "v": "external",
+     "x": 107,
+     "y": 0,
+     "r": 0,
+     "f": {
+      "v": "F7C-S Hornet Ghost Mk II",
+      "m": {}
+     }
+    },
+    {
+     "u": "bl6amz45",
+     "n": "Golem",
+     "v": "internal",
+     "x": 42.86,
+     "y": -7.87,
+     "r": 0,
+     "f": {
+      "v": "Golem",
+      "m": {}
+     }
+    },
+    {
+     "u": "nsci3pco",
+     "n": "Arrow",
+     "v": "internal",
+     "x": 43.86,
+     "y": 1.63,
+     "r": 0,
+     "f": {
+      "v": "Arrow",
+      "m": {}
+     }
+    },
+    {
+     "u": "ikstz41j",
+     "n": "HM6 Auxilia",
+     "v": "internal",
+     "x": 58.86,
+     "y": 8.17,
+     "r": 0,
+     "f": {
+      "v": "HM6 Auxilia",
+      "m": {}
+     }
+    },
+    {
+     "u": "0oiqtubv",
+     "n": "MFC",
+     "v": "internal",
+     "x": 114.92,
+     "y": -8.87,
+     "r": 0,
+     "f": {
+      "v": "MFC",
+      "m": {}
+     }
+    },
+    {
+     "u": "2ybbjdyx",
+     "n": "Salvation",
+     "v": "internal",
+     "x": 58.86,
+     "y": -6.87,
+     "r": 0,
+     "f": {
+      "v": "Salvation",
+      "m": {}
+     }
+    },
+    {
+     "u": "rdj1vp8y",
+     "n": "C8 PIsces",
+     "v": "internal",
+     "x": 64.86,
+     "y": 0.63,
+     "r": 0,
+     "f": {
+      "v": "C8R Pisces Rescue",
+      "m": {}
+     }
+    },
+    {
+     "u": "8q23npdm",
+     "n": "UTV (big buggy)",
+     "v": "internal",
+     "x": 37.86,
+     "y": -4.37,
+     "r": 0,
+     "f": {
+      "v": "UTV",
+      "m": {}
+     }
+    },
+    {
+     "u": "0usfmi1r",
+     "n": "X1 / Variants",
+     "v": "internal",
+     "x": 37.86,
+     "y": -10.87,
+     "r": 0,
+     "f": {
+      "v": "X1",
+      "m": {}
+     }
+    },
+    {
+     "u": "gy4sqj9c",
+     "n": "Pulse / LX",
+     "v": "internal",
+     "x": 36.86,
+     "y": -2.37,
+     "r": 0,
+     "f": {
+      "v": "Pulse",
+      "m": {}
+     }
+    },
+    {
+     "u": "1at6kyg4",
+     "n": "M80",
+     "v": "external",
+     "x": 83,
+     "y": 2.13,
+     "r": 180,
+     "f": {
+      "v": "M80",
+      "m": {}
+     }
+    },
+    {
+     "u": "8csexhln",
+     "n": "F7C-M Super Hornet Mk II",
+     "v": "internal",
+     "x": 83.86,
+     "y": -1.87,
+     "r": 0,
+     "f": {
+      "v": "F7C-M Super Hornet Mk II",
+      "m": {}
+     }
+    },
+    {
+     "u": "m2d3hza7",
+     "n": "M50",
+     "v": "external",
+     "x": 29,
+     "y": 6.13,
+     "r": 0,
+     "f": {
+      "v": "M50 Interceptor",
+      "m": {}
+     }
+    },
+    {
+     "u": "pljz1l17",
+     "n": "Razor / variants",
+     "v": "external",
+     "x": 14,
+     "y": 5.13,
+     "r": 0,
+     "f": {
+      "v": "Razor EX",
+      "m": {}
+     }
+    }
+   ],
+   "my": {},
+   "stock": {},
+   "extra": [],
+   "cost": {},
+   "load": {
+    "order": [],
+    "done": {}
+   }
+  }
+ }
+]

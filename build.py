@@ -76,6 +76,9 @@ def main(path):
     if os.path.exists("tools/future.json"):  # ships not in the sheet that may fit the top pads in a future update
         for n, e in json.load(open("tools/future.json", encoding="utf-8")).items():
             out.append({"n": n, "m": e["m"], "k": e["k"], "e": "future", "i": None, "fut": True})
+    newships = {k: v for k, v in json.load(open("tools/new_ships.json", encoding="utf-8")).items() if not k.startswith("_")} if os.path.exists("tools/new_ships.json") else {}
+    for n, e in newships.items():  # released after the fit sheet: fit untested
+        out.append({"n": n, "m": e["m"], "k": e["k"], "e": "untested", "i": "untested", "new": True})
     json.dump(out, open("data.json", "w"), ensure_ascii=False, indent=1)
     assets = json.load(open("assets.json", encoding="utf-8")) if os.path.exists("assets.json") else {}
     page, split = [], []
@@ -87,9 +90,20 @@ def main(path):
     _src = {"store": json.load(open("store_dims.json", encoding="utf-8")) if os.path.exists("store_dims.json") else {},
             "wiki": json.load(open("wiki_dims.json", encoding="utf-8")) if os.path.exists("wiki_dims.json") else {}}
     swaps = json.load(open("tools/dim_swaps.json", encoding="utf-8")) if os.path.exists("tools/dim_swaps.json") else {}
+    for n, e in newships.items():
+        aliases.setdefault(n, [n])
+        sz = e["S"].get("store") or e["S"].get("wiki") or e["S"].get("game")
+        load["ships"].setdefault(n, {"L": sz[0], "B": sz[1], "H": sz[2], "role": None, "crew": None, "slots": [], "ng": "game" not in e["S"]})
+        for k in ("store", "wiki"):
+            if k in e["S"]:
+                _src[k][n] = {"L": e["S"][k][0], "B": e["S"][k][1], "H": e["S"][k][2], "src": e["src"].get(k)}
+        if "game" in e["S"]:
+            load["ships"][n].update(L=e["S"]["game"][0], B=e["S"]["game"][1], H=e["S"]["game"][2])
+        if e.get("standin") and e["standin"] in assets:
+            assets[n] = dict(assets[e["standin"]])
     for n, s in load["ships"].items():
         S = {}
-        if s.get("L"):
+        if s.get("L") and not s.pop("ng", False):
             S["game"] = [s["L"], s["B"], s.get("H")]
         for k in ("store", "wiki"):
             w = _src[k].get(n)
@@ -101,13 +115,13 @@ def main(path):
         s["S"] = S
     # Size priority (user's rule): overrides > RSI store page > game data > wiki.
     # loadouts.json holds game data; the store page replaces it wherever it has specs.
-    if os.path.exists("store_dims.json"):
-        for n, w in json.load(open("store_dims.json", encoding="utf-8")).items():
+    if True:
+        for n, w in _src["store"].items():
             s = load["ships"].get(n)
             if s:
                 s.update(L=w["L"], B=w["B"], ds="store", **({"H": w["H"]} if w.get("H") else {}))
-    if os.path.exists("wiki_dims.json"):
-        for n, w in json.load(open("wiki_dims.json", encoding="utf-8")).items():
+    if True:
+        for n, w in _src["wiki"].items():
             s = load["ships"].get(n)
             if s and s.get("ds") != "store":  # wiki beats game data when the store page has no size
                 s.update(L=w["L"], B=w["B"], ds="wiki", **({"H": w["H"]} if w.get("H") else {}))
@@ -134,6 +148,8 @@ def main(path):
             d["ck"] = collision_shape(a["top"])
             d["cw"] = collision_shape(a["top"], pad=15)
         d["v"] = [n for n in aliases.get(d["n"], []) if n in load["ships"]]
+        if d["n"] in newships and newships[d["n"]].get("standin"):
+            d["si"] = newships[d["n"]]["standin"]
         if aliases.get(d["n"]):
             d["iv"] = aliases[d["n"]][0]  # the variant the top-down image shows
         clusters = []  # variants whose size differs by 1.5 m or more get their own list item
@@ -172,7 +188,8 @@ def main(path):
     open("index.html", "w", encoding="utf-8").write(
         tpl.replace("__DATA__", json.dumps(page, ensure_ascii=False, separators=(",", ":")))
         .replace("__LOAD__", json.dumps(load, ensure_ascii=False, separators=(",", ":")))
-        .replace("__LIBIMG__", json.dumps(libimg)))
+        .replace("__LIBIMG__", json.dumps(libimg))
+        .replace("__PRESETS__", json.dumps(json.load(open("tools/presets.json", encoding="utf-8")) if os.path.exists("tools/presets.json") else [], ensure_ascii=False, separators=(",", ":"))))
     print(len(out), "entries;", len(page), "list items")
     for g, parts in split:
         print("split", g, "->", parts)

@@ -765,5 +765,37 @@
   "e": "future",
   "i": null,
   "fut": true
+ },
+ {
+  "n": "HM6 Auxilia",
+  "m": "Anvil",
+  "k": "ground",
+  "e": "untested",
+  "i": "untested",
+  "new": true
+ },
+ {
+  "n": "MFC",
+  "m": "Greycat",
+  "k": "ground",
+  "e": "untested",
+  "i": "untested",
+  "new": true
+ },
+ {
+  "n": "M60",
+  "m": "Origin",
+  "k": "ship",
+  "e": "untested",
+  "i": "untested",
+  "new": true
+ },
+ {
+  "n": "RAPTOR",
+  "m": "MISC",
+  "k": "ground",
+  "e": "untested",
+  "i": "untested",
+  "new": true
  }
 ]
